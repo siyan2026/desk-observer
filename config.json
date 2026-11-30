@@ -5,11 +5,7 @@
     "KeePass.exe",
     "Bitwarden.exe",
     "支付宝.exe",
-    "Alipay.exe",
-    "WeChat.exe",
-    "QQ.exe",
-    "Weixin.exe",
-    "TIM.exe"
+    "Alipay.exe"
   ],
   "忽略的应用": [
     "LockApp.exe",
