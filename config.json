@@ -1,0 +1,5 @@
+{
+  "间隔秒": 15,
+  "隐藏标题的应用": ["1Password.exe", "KeePass.exe", "Bitwarden.exe", "支付宝.exe", "Alipay.exe"],
+  "忽略的应用": ["LockApp.exe", "ApplicationFrameHost.exe"]
+}
